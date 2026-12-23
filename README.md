@@ -1,11 +1,11 @@
 <div align="center">
 
-<!-- HEADER ANIMADO -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=250&section=header&text=CRISTHOPER%20SOCALAY&fontSize=54&fontColor=00f5ff&fontAlignY=40&desc=◈%20Full%20Stack%20Developer%20◈%20Cloud%20Architect%20◈%20DevOps%20◈%20Perú%20🇵🇪&descAlignY=63&descSize=16&animation=fadeIn&stroke=00f5ff&strokeWidth=1" width="100%"/>
+<!-- ══════════════════════ HEADER ANIMADO ══════════════════════ -->
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=250&section=header&text=CRISTHOPER%20SOCALAY&fontSize=54&fontColor=00f5ff&fontAlignY=40&desc=%E2%97%88%20Full%20Stack%20Developer%20%E2%97%88%20Cloud%20Architect%20%E2%97%88%20DevOps%20%E2%97%88%20Per%C3%BA%20%F0%9F%87%B5%F0%9F%87%AA&descAlignY=63&descSize=16&animation=fadeIn&stroke=00f5ff&strokeWidth=1" width="100%"/>
 
 <!-- TYPING EFFECT -->
 <a href="https://github.com/CristhoperSocalayR">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=600&color=00F5FF&center=true&vCenter=true&width=860&height=50&lines=%3E+Initializing+developer.profile...+🚀;Full+Stack+%7C+Cloud+AWS+%26+Azure+%7C+DevOps+☁️;Microservices+%7C+Cloud+Native+%7C+CI%2FCD+⚙️;WordPress+%7C+WooCommerce+%7C+CMS+Solutions+🌐;Clean+Code.+Scalable+Systems.+Real+Impact.+⚡" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=600&color=00F5FF&center=true&vCenter=true&width=860&height=50&lines=%3E+Initializing+developer.profile...+%F0%9F%9A%80;Full+Stack+%7C+Cloud+AWS+%26+Azure+%7C+DevOps+%E2%98%81%EF%B8%8F;Microservices+%7C+Cloud+Native+%7C+CI%2FCD+%E2%9A%99%EF%B8%8F;WordPress+%7C+WooCommerce+%7C+CMS+Solutions+%F0%9F%8C%90;Clean+Code.+Scalable+Systems.+Real+Impact.+%E2%9A%A1" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -14,7 +14,7 @@
 <p>
   <a href="https://linkedin.com/in/cristhopersocalay"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://wa.me/51982316366"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
-  <a href="mailto:cristhoper.socalay@ejemplo.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+  <a href="mailto:cristhopersocalayramirez@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
   <a href="https://github.com/CristhoperSocalayR"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
@@ -29,8 +29,8 @@
   <a href="#-whoami"><b>[ whoami ]</b></a> ·
   <a href="#-servicios"><b>[ servicios ]</b></a> ·
   <a href="#-stack-tecnológico"><b>[ stack ]</b></a> ·
-  <a href="#-github-intelligence"><b>[ stats ]</b></a> ·
-  <a href="#-proyectos-destacados"><b>[ proyectos ]</b></a> ·
+  <a href="#-github-stats"><b>[ stats ]</b></a> ·
+  <a href="#-proyectos"><b>[ proyectos ]</b></a> ·
   <a href="#-contáctame"><b>[ contacto ]</b></a>
 </p>
 
@@ -142,9 +142,9 @@ flowchart TB
 ### 🗄️ Bases de Datos
 <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,redis&theme=dark&perline=5"/>
 <br/>
-<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-<img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white"/>
+<img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
+<img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white"/>
 
 ### ☁️ Cloud — AWS · Azure · GCP
 <img src="https://skillicons.dev/icons?i=aws,azure,gcp&theme=dark&perline=3"/>
@@ -188,7 +188,7 @@ flowchart TB
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f5ff,50:7b2ff7,100:00f5ff&height=3&section=header" width="100%"/>
 
-## 📊 GitHub Intelligence
+## 📊 GitHub Stats
 
 <div align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=CristhoperSocalayR&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00f5ff&icon_color=00f5ff&text_color=c9d1d9&border_radius=10&count_private=true"/>
@@ -221,20 +221,37 @@ flowchart TB
 ### 🟡 Pacman — Comiendo mis contribuciones
 
 <div align="center">
-  <img alt="Pacman" src="https://raw.githubusercontent.com/CristhoperSocalayR/CristhoperSocalayR/output/pacman-contribution-graph-dark.svg" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CristhoperSocalayR/CristhoperSocalayR/output/pacman-dark.svg"/>
+    <img alt="Pacman" src="https://raw.githubusercontent.com/CristhoperSocalayR/CristhoperSocalayR/output/pacman.svg" width="100%"/>
+  </picture>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f5ff,50:7b2ff7,100:00f5ff&height=3&section=header" width="100%"/>
 
-## 🚀 Proyectos Destacados
+## 🚀 Proyectos
 
-<!-- Reemplaza "proyecto-ejemplo-N" por el nombre real de tus repositorios -->
+<!-- ══════════════════════════════════════════════════════════════════
+     Cuando tengas repos públicos, reemplaza la tabla de abajo por
+     tarjetas fijadas. Ejemplo (cambia "nombre-repo" por tu repo):
+
+     <a href="https://github.com/CristhoperSocalayR/nombre-repo">
+       <img src="https://github-readme-stats.vercel.app/api/pin/?username=CristhoperSocalayR&repo=nombre-repo&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00f5ff&border_radius=10" width="48%"/>
+     </a>
+     ══════════════════════════════════════════════════════════════════ -->
+
 <div align="center">
-  <a href="https://github.com/CristhoperSocalayR/proyecto-ejemplo-1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CristhoperSocalayR&repo=proyecto-ejemplo-1&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00f5ff&icon_color=F8D866&border_radius=10" width="48%"/></a>
-  <a href="https://github.com/CristhoperSocalayR/proyecto-ejemplo-2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CristhoperSocalayR&repo=proyecto-ejemplo-2&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00f5ff&icon_color=F8D866&border_radius=10" width="48%"/></a>
-  <br/>
-  <a href="https://github.com/CristhoperSocalayR/proyecto-ejemplo-3"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CristhoperSocalayR&repo=proyecto-ejemplo-3&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00f5ff&icon_color=F8D866&border_radius=10" width="48%"/></a>
-  <a href="https://github.com/CristhoperSocalayR/proyecto-ejemplo-4"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CristhoperSocalayR&repo=proyecto-ejemplo-4&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00f5ff&icon_color=F8D866&border_radius=10" width="48%"/></a>
+
+| 🚧 Proyecto | 📝 Descripción | 🛠️ Stack | 📌 Estado |
+|:---|:---|:---:|:---:|
+| **E-commerce Platform** | Tienda online escalable con pasarela de pagos | WooCommerce · Node · AWS | 🔨 En desarrollo |
+| **Cloud Native API** | Arquitectura de microservicios con CI/CD completo | Java · Spring · K8s | 🔨 En desarrollo |
+| **Portfolio & CMS** | Sitio corporativo con panel de administración | React · WordPress | 🔨 En desarrollo |
+
+<br/>
+
+<img src="https://img.shields.io/badge/M%C3%A1s_proyectos-PR%C3%93XIMAMENTE-7b2ff7?style=for-the-badge&labelColor=0f0c29" alt="Próximamente"/>
+
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f5ff,50:7b2ff7,100:00f5ff&height=3&section=header" width="100%"/>
@@ -254,7 +271,7 @@ flowchart TB
 <a href="https://linkedin.com/in/cristhopersocalay"><img src="https://img.shields.io/badge/💼_LinkedIn-cristhopersocalay-0077B5?style=for-the-badge&labelColor=0f0c29"/></a>
 <a href="https://wa.me/51982316366"><img src="https://img.shields.io/badge/📱_WhatsApp-+51_982_316_366-25D366?style=for-the-badge&labelColor=0f0c29"/></a>
 <br/>
-<a href="mailto:cristhoper.socalay@ejemplo.com"><img src="https://img.shields.io/badge/✉️_Email-cristhoper.socalay@ejemplo.com-D14836?style=for-the-badge&labelColor=0f0c29"/></a>
+<a href="mailto:cristhopersocalayramirez@gmail.com"><img src="https://img.shields.io/badge/✉️_Email-cristhopersocalayramirez@gmail.com-D14836?style=for-the-badge&labelColor=0f0c29"/></a>
 <a href="https://github.com/CristhoperSocalayR"><img src="https://img.shields.io/badge/🐙_GitHub-CristhoperSocalayR-181717?style=for-the-badge&labelColor=0f0c29"/></a>
 
 <br/><br/>
@@ -268,5 +285,5 @@ flowchart TB
 
 </div>
 
-<!-- FOOTER ANIMADO -->
+<!-- ══════════════════════ FOOTER ANIMADO ══════════════════════ -->
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:24243e,50:302b63,100:0f0c29&height=140&section=footer&reversal=true&animation=fadeIn" width="100%"/>
